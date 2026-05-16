@@ -1,8 +1,3 @@
-## 20. README sugerido para GitHub
-
-El repositorio puede incluir un archivo `README.md` con la siguiente estructura:
-
-```markdown
 # Predicción de discontinuidad empresarial en Ecuador usando Machine Learning
 
 Este proyecto utiliza información financiera de empresas ecuatorianas reportadas en Supercias entre 2018 y 2023 para predecir la salida permanente del panel observado.
@@ -38,4 +33,3 @@ https://github.com/vmoprojs/DataLectures/blob/master/ML/datos_supercias_limpios_
 ## Nota metodológica
 
 La salida permanente del panel no debe interpretarse automáticamente como quiebra legal, sino como un proxy de discontinuidad empresarial observada.
-```
